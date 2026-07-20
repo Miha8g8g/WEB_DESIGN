@@ -1,0 +1,33 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Purchase</title>
+</head>
+<body>
+    <div>
+        <h3>Purchase registration</h3>
+        <form method="post" action="">
+            <input type="hidden" value="@ViewBag.BookID" name="BookID" />
+            <table>
+                <tr>
+                    <td><p>Enter your name</p></td>
+                    <td><input type="text" name="PurchaseName" /></td>
+                </tr>
+                <tr>
+                    <td><p>Enter your address</p></td>
+                    <td><input type="text" name="Address" /></td>
+                </tr>
+                <tr>
+                    <td><input type="submit" value="Submit" /></td>
+                    <td></td>
+                </tr>
+            </table>
+        </form>
+    </div>
+</body>
+</html>

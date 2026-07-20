@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <title>CV Form</title>
+</head>
+
+<body>
+    <form action="/C:\Users\Miha\source\repos\Веб дизайн\Лаба 4\action_page\action_page.php" target="_blank" method="post" autocomplete="off">
+
+        <h1>АНКЕТА</h1>
+        <h3>Заповніть анкету для прійняття на роботу</h3>
+
+        <label for="search">Пошук:</label>
+        <input type="search" id="search" name="search"><br><br><br>
+
+        <fieldset>
+            <legend> Персональні данні</legend>
+            <p>Введіть ваше ПІБ та вік:</p>
+            <label for="fname">Прізвище</label><br>
+            <input type="text" id="fname" name="fname" value="" required><br>
+            <label for="lname">Ім'я</label><br>
+            <input type="text" id="lname" name="lname" value="" required><br>
+            <label for="bname">По бітькові</label><br>
+            <input type="text" id="bname" name="bname" value="" required><br>
+
+            <label for="old">Вік</label><br>
+            <div>
+                <input type="range" id="a" value="0" oninput="x.value=parseInt(a.value)">
+                <output name="x" for="a"></output>
+            </div>
+            <br>
+            <label for="email">Введіть ваш E-mail:</label>
+            <input type="email" id="email" name="email">
+            <br>
+            <label for="phone">Введіть ваш номер телефону:</label>
+            <input type="tel" id="phone" name="phone" placeholder="000-000-00-00" pattern="[0-9]{3}-[0-9]{3}-[0-9]{2}-[0-9]{2}" >
+            <br>
+            <label for="homepage">Додайте ссилку на репозиторій:</label>
+            <input type="url" id="homepage" name="homepage">
+            <br>
+            <input type="image" src="C:\Users\Miha\Pictures\обои\151668-logo-risunok_m-chernyj_belyj_m-lapa-emblema-2560x1440.jpg" alt="Submit" width="48" height="48">
+            <br>
+            <p>Чи погоджуєтксь ви на обрабку персональних данних? </p>
+            <button type="button" onclick="alert('Дякуємо за розуміння!')">Так</button>
+        </fieldset>
+
+        <br>
+        <fieldset>
+            <p>Оберіть мову, яку ви знаєте найкраще :</p>
+            <input type="radio" id="Python" name="Мова" value="Python">
+            <label for="Python">Python</label><br>
+            <input type="radio" id="C#" name="Мова" value="C#">
+            <label for="C#">C#</label><br>
+            <input type="radio" id="C++" name="Мова" value="C++">
+            <label for="C++">C++</label><br>
+            <input type="radio" id="Java" name="Мова" value="Java">
+            <label for="Java">Java</label><br>
+            <input type="radio" id="HTML" name="Мова" value="HTML">
+            <label for="HTML">HTML</label>
+
+            <p>Оберіть мову(и), якими ви володієте:</p>
+            <input type="checkbox" id="HTML1" name="мову" value="HTML1">
+            <label for="HTML1">HTML</label><br>
+            <input type="checkbox" id="Java1" name="мову" value="Java1">
+            <label for="Java1">Java</label><br>
+            <input type="checkbox" id="C++1" name="мову" value="C++1">
+            <label for="C++1">C++</label><br>
+            <input type="checkbox" id="C#1" name="мову" value="C#1">
+            <label for="C#1">C#</label><br>
+            <input type="checkbox" id="Python1" name="мову" value="Python1">
+            <label for="Python1">Python</label><br>
+            <input type="checkbox" id="JavaScript1" name="мову" value="JavaScript1">
+            <label for="JavaScript1">JavaScript</label><br>
+            <input type="checkbox" id="CSS1" name="мову" value="CSS1">
+            <label for="CSS1">CSS</label><br>
+            <br>
+
+
+            <label for="Посада">Оберіть бажану посаду:</label>
+            <select id="Посада" name="Посада">
+                <option value="Soft engineer" >Soft engineer</option>
+                <option value="Fullstack developer" selected>Fullstack developer</option>
+                <option value="Backend" >Backend</option>
+                <option value="Frontend" >Frontend</option>
+                <option value="Networks engineer" >Networks engineer</option>
+            </select>
+
+            <br><br>
+            <label for="browser">Оберіть компанію:</label>
+            <input list="browsers" name="browser" id="browser">
+
+            <datalist id="browsers">
+                <option value="Epam">
+                <option value="Google">
+                <option value="Mojang">
+                <option value="Microsoft">
+
+            </datalist>
+            <br><br>
+            <label for="quantity">Оберіть бажану ставку:</label>
+            <input type="number" id="quantity" name="quantity" min="5000" max="40000">
+            <br><br><br>
+            <textarea name="massege" rows="10" cols="30">Додаткова інформація.</textarea>
+            <div action="/C:\Users\Miha\source\repos\Веб дизайн\Лаба 4\action_page\action_page.php">
+                <label for="myfile">Оберіть файл:</label>
+                <input type="file" id="myfile" name="myfile"><br><br>
+            </div>
+        </fieldset>
+
+        <label for="favcolor">Слава Україні!</label><br>
+        <input type="color" id="favcolor" name="favcolor" value="#0742F2"><br>
+        <input type="color" id="favcolor" name="favcolor" value="#F1F500">
+
+        <br><br>
+        <label for="Дата">Введіть дату заявки:</label>
+        <input type="datetime-local" id="Дата" name="Дата"><input type="week" id="week" name="week"><input type="month" id="month" name=" month">
+        <br><br>
+        <input type="submit" value="Підтвердити"><input type="reset" value="Reset">
+
+
+    </form>
+
+</body>
+</html> 
